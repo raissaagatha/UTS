@@ -44,7 +44,7 @@ public class Parkir {
             total = total + harga;
             System.out.print("Ada Kendaraan Lagi? (YES/NO) : ");
             ulang = parkir.nextLine();
-        } while (ulang.equalsIgnoreCase("YES"));
+        } while (ulang == "YES");
         System.out.println("\n------------------------------------------------");
         System.out.println("            REKAP PARKIR HARI INI               ");
         System.out.println("------------------------------------------------");
